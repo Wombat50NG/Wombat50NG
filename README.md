@@ -1,6 +1,6 @@
 ## Hi there 👋, I'm Will
 
-Second year Software Engineering student at the University of Kent, currently looking at summer internships in software engineering.
+Third year Software Engineering student at the University of Keele.
 
 ## Skills
 - **Languages:** Java, PHP, JavaScript, HTML, CSS
